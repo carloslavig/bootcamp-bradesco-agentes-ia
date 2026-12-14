@@ -3,6 +3,13 @@
 Chat em português que responde sobre contas, saldos e gastos de uma loja. A IA não inventa números: busca tudo por MCP.
 Banco 100% fictício (`banco_fake.py`, convenção da Plaid: valor positivo = saída).
 
+## Chat publicado (Lovable)
+App no ar: https://layla-real-talk-finance.lovable.app
+
+![Chat da Layla](print-chat-layla.jpg)
+
+Valores conferidos contra o servidor MCP (saldo total R$ 16.820,55; insumos R$ 3.090,00; maior gasto R$ 1.840,00). O chat usa os mesmos dados ficticios embutidos; nao esta ligado diretamente ao servidor MCP.
+
 ## Ferramentas MCP (`servidor_mcp.py`)
 `listar_contas`, `consultar_saldo`, `listar_transacoes`, `gastos_por_categoria`, `maior_gasto`.
 
